@@ -1,0 +1,12 @@
+{
+  "id": "rainbow-3d",
+  "name": "3D 七彩虹 / 3D Rainbow",
+  "summary": "立体虹彩卡片、七色光边、渐变矢量图标与 Space Grotesk 字体，真实展示 LKM、GKI 和越狱 LKM 状态，支持日夜主题与自定义背景；需要包含 3D 七彩虹渲染器的 SterSU 3.3.4。",
+  "engine": "rainbow_3d",
+  "variant": null,
+  "version": 3,
+  "downloadUrl": "https://raw.githubusercontent.com/fixz232/SterSU-ThemeStore/main/interface-styles/packages/rainbow-3d-prism-v1.ksstyle",
+  "sha256": "7438b9d0a610b3bac6ce3104714f1c9f42827edfcda49e423b262bba68edbd0f",
+  "sizeBytes": 68237,
+  "accent": 4287327960
+}
